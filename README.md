@@ -1,5 +1,9 @@
 # devio-litellm-structured-output
 
+## 元記事
+
+- https://dev.classmethod.jp/articles/python-litellm-structured-output/
+
 ## このリポジトリについて
 
 DevelopersIO（dev.classmethod.jp）の記事で使ったサンプルコードです。
